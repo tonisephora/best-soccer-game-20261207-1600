@@ -30,7 +30,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 - **WASD / Arrow keys** — move (you control the ringed Azure player, the one nearest the ball)
 - **SPACE** — shoot toward the Crimson goal
-- **SHIFT** — sprint
+- **SHIFT** — sprint (drains stamina; rest to recover)
 - **ENTER / click KICK OFF** — start the match
 - **R** — play again after full time
 - **M** — mute / unmute the sound
