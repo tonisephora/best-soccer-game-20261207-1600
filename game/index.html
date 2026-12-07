@@ -3,17 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Striker Showdown — 90-Second Soccer</title>
+<link rel="icon" href="data:,">
+<title>Striker Showdown — arcade soccer</title>
 <style>
-  html, body { margin: 0; padding: 0; background: #0a1220; height: 100%; }
-  body { display: flex; align-items: center; justify-content: center; }
-  canvas { width: min(1280px, 100vw); height: auto; display: block; background: #237032; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1f14; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 </style>
 </head>
 <body>
-<!-- Striker Showdown: 90-second arcade soccer, Azure FC vs Crimson FC. -->
-<canvas id="game" width="1280" height="720"></canvas>
-<noscript><p style="color:#fff;font-family:sans-serif">Striker Showdown needs JavaScript to play.</p></noscript>
+<canvas id="game" aria-label="Striker Showdown: 90 seconds of 4-a-side arcade soccer. Azure FC against Crimson FC."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<noscript>Striker Showdown needs JavaScript to play.</noscript>
 <script type="module" src="./src/main.js"></script>
 </body>
 </html>
